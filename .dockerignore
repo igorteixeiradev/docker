@@ -98,3 +98,6 @@ venv/
 
 # VS Code
 .vscode/
+
+#Docker volumes
+.docker/
